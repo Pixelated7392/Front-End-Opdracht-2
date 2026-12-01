@@ -1,0 +1,51 @@
+/* =========================================
+   Opdracht 2 - Bootstrap rows and columns
+   Deze stylesheet staat NA Bootstrap in de <head>,
+   zodat onze regels die van Bootstrap overschrijven.
+   ========================================= */
+
+/* Classes uit "Opdracht 2 voorbereiden" */
+.achtergrond-licht {
+    background-color: #eee;
+    padding: 20px;
+}
+
+.achtergrond-donker {
+    background-color: #aaa;
+    padding: 20px;
+}
+
+.achtergrond-wit {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 6px; /* afgeronde hoekjes */
+    height: 100%;       /* blokken in dezelfde rij even hoog */
+}
+
+/* Lettertype van de titels zoals in het voorbeeld */
+h2,
+h3 {
+    font-family: "Courier New", Courier, monospace;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 1rem;
+}
+
+/* Afbeelding met afgeronde hoekjes */
+.afgerond {
+    border-radius: 6px;
+}
+
+/* De laatste regel tekst in een wit blok geen extra ruimte onder */
+.achtergrond-wit p:last-child,
+.achtergrond-wit ul,
+.achtergrond-wit table {
+    margin-bottom: 0;
+}
